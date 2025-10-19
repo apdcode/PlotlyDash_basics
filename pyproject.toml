@@ -1,0 +1,11 @@
+[project]
+name = "plotlydash-basics"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "dash>=3.2.0",
+    "jupyter>=1.1.1",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "plotly>=6.3.1",
+]
